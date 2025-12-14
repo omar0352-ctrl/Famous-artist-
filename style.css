@@ -1,0 +1,78 @@
+
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  background: #fef6f0;
+  color: #333;
+}
+nav {
+  background: #c8f4f9;
+  padding: 15px;
+  text-align: center;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+nav a {
+  color: #555;
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 16px;
+}
+nav a:hover {
+  color: #ffb6b9;
+}
+.hero {
+  background: url('images/starry_night.png') center/cover no-repeat;
+  height: 350px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 40px;
+  font-weight: bold;
+  text-shadow: 0 0 10px black;
+}
+.card {
+  width: 80%;
+  margin: 30px auto;
+  padding: 20px;
+  background: #fff5b1;
+  border-radius: 15px;
+  box-shadow: 0 3px 15px rgba(0,0,0,0.1);
+}
+.artist-img {
+  width: 300px;
+  display: block;
+  margin: 20px auto;
+  border-radius: 12px;
+}
+.gallery {
+  width: 90%;
+  margin: 20px auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+.gallery img {
+  width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+}
+button {
+  padding: 10px 20px;
+  background: #c8f4f9;
+  color: #333;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+button:hover {
+  background: #a0e3f2;
+}
+input, select {
+  padding: 8px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  margin: 10px 0;
+}
